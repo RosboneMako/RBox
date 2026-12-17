@@ -5,10 +5,12 @@ JUCE 8 Guitar Processor VST3 and EXE
 * Written in Visual C++ 2022.
 * Rosbone DSP
 * Author: Mako
-* Version: 5.00s
+* Version: 5.00
 * Posted: Dec 17, 2026
 
 ![Demo Image](Docs/rbox_demo.png)
+
+THE ZIP FILE HOUSES ALL OF THE SOURCE FILES, VST3, AND EXE.
 
 VERSION
 ------------------------------------------------------------------
