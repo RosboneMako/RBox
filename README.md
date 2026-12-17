@@ -8,7 +8,7 @@ JUCE 8 Guitar Processor VST3 and EXE
 * Version: 5.00s
 * Posted: Dec 17, 2026
 
-![Demo Image](docs/rbox_demo.png)
+![Demo Image](Docs/rbox_demo.png)
 
 VERSION
 ------------------------------------------------------------------
@@ -249,7 +249,7 @@ The concept of making an Amp IR is:
 4) The difference of those two sweeps is the input EQ response of the amp.
 5) Convert the difference sweep to an IR.
 
-![Demo REW Image](docs/rew_sweeps_01.png)
+![Demo REW Image](Docs/rew_sweeps_01.png)
 
 QUICK GUIDE
 1) Download REW, install, etc.
@@ -307,10 +307,10 @@ terrible noise and harshness. Your guitar will also probably never create freqs 
 you can adjust until it sounds good to your ears. 
 
 EXAMPLE IR PULSE IN GOLDWAVE<br/>
-![Demo GoldWave Image](docs/gw_ir_file_01.png)
+![Demo GoldWave Image](Docs/gw_ir_file_01.png)
 
 EXAMPLE FFT VIEW OF IR PULSE IN GOLDWAVE<br/>
-![Demo IR FFT Image](docs/gw_ir_file_02.png)
+![Demo IR FFT Image](Docs/gw_ir_file_02.png)
 
 GOLDWAVE SPECIFIC HELP<br/>
 Goldwave is a dedicated audio editor. It has a MAIN window and a CONTROL window. CONTROL lets you monitor the output of the wave file and lets 
