@@ -31,20 +31,20 @@ WAVE files used in the VST will NOT BE AVAILABLE
 from within the DAW at startup or its presets. 
 
 In order to utilize external files in the VST a database must be used.
-MD uses an external database to store Amplifier and Speaker IR paths
+RBox uses an external database to store Amplifier and Speaker IR paths
 so they can easily be recalled from within a DAW.
 
 DATABASE OPERATION<br/>
-MD has 20 built in amplifier models and 20 built in speaker IRs. <br/>
-MD can access external amps and IRs if they are defined in the Amp/IR database. <br/>
+RBox has 20 built in amplifier models and 20 built in speaker IRs. <br/>
+RBox can access external amps and IRs if they are defined in the Amp/IR database. <br/>
 
 To edit the database, select the DEFINE AMPS or DEFINE IRS buttons on the main menu.
 When editing, simply left mouse click to add items or right click to delete items.
 Changes are automatically saved as you edit. Amps or IRs should be reselected if they
 were in use while editing.
 
-The Amps and Speaker IRs are referenced in the DAW and MD by slot number only. Changing an amp in
-the database will change it in any DAW or MD preset. 
+The Amps and Speaker IRs are referenced in the DAW and RBox by slot number only. Changing an amp in
+the database will change it in any DAW or RBox preset. 
 
 HINT: It is advised to rename the external files to the database slot they will be assigned.
 Numbering the files will greatly simplify use on multiple computers.<br/>
@@ -53,15 +53,15 @@ For example a v30 IR could be called 55_v30. When setting up the VST on another 
 be easy to organize the IRs, 55_v30 needs to be loaded into slot 55.
 
 
-MD PRESETS<br/>
-In its normal use, the MD VST should use the DAW preset save/load. When using
-the standalone EXE, MD can load/save complete setups by selecting Load/Save
-preset buttons. It may be easier to use the MD presets when sharing across multiple PCs.
+RBOX PRESETS<br/>
+In its normal use, the RBox VST should use the DAW preset save/load. When using
+the standalone EXE, RBox can load/save complete setups by selecting Load/Save
+preset buttons. It may be easier to use the RBox presets when sharing across multiple PCs.
 
 
 SIGNAL PATH
 ------------------------------------------------------------------
-MD has a fixed signal path. All audio moves from left to right from the signal path diagram.
+RBox has a fixed signal path. All audio moves from left to right from the signal path diagram.
 Optionally, the Delay and Reverb blocks can be placed in parallel. The UI diagram will not
 be changed when in parallel.
 
@@ -79,7 +79,7 @@ resampling of the IR (Size).
 There are 20 programmed IRs built in to the VST. An additional 179 IRs can be added
 to the IR databse. IRs can be resampled using the SIZE control.
 
-As with the Amp database, an IR is referenced by its slot number in both MD and the DAW.
+As with the Amp database, an IR is referenced by its slot number in both RBox and the DAW.
 Changing an IR in the databse will change it everywhere it is referenced. Again, best
 practice would be to number the IR files with a slot number prefix.
 
@@ -131,7 +131,7 @@ Boom and Crisp are Hi/Lo cut filters to let you adjust the EQ going into the Amp
 Boom and Crisp are typical 1st order Low/High Cut filters.
 
 SLOPE<br/>
-MD amps use two styles of clipping: Hard and Soft. The slope control mixes
+RBox amps use two styles of clipping: Hard and Soft. The slope control mixes
 between the two types. Soft is best used for low gain and hard for high gain.
 
 THUMP, AIR, POWER, and THIN<br/>
@@ -174,7 +174,7 @@ volume while playing and increase it when not playing.
 
 REVERB BLOCK<br/>
 ------------------------------------------------------------------
-MD has a very simplistic reverb based on 16 different delays being
+RBox has a very simplistic reverb based on 16 different delays being
 mixed together. Reverbs 0-10 use a simpler algorithm and sound very
 delay-like. Reverbs 11-19 are denser and come closer to a normal reverb
 effect.
@@ -186,7 +186,7 @@ chorus applied to the wet effect helps smooth the echoes.
 
 EXTERNAL IMPULSE RESPONSES<br/>
 ------------------------------------------------------------------
-MD uses 1024 sample IRs. The program does not try to parse out WAVE
+RBox uses 1024 sample IRs. The program does not try to parse out WAVE
 files. It assumes the first 1024 samples are the correct IR data. It
 is best to verify the files in an external program before use. 
 
